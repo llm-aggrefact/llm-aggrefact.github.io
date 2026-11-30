@@ -74,6 +74,8 @@ export default function Leaderboard({ scoresData }: LeaderboardProps) {
   const [selectedColumns, setSelectedColumns] =
     useState<(keyof ModelData)[]>(allColumns);
   const [selectedModels, setSelectedModels] = useState<string[]>([
+    "GauntletScore Sovereign 1.0",
+    "GauntletScore",
     "Decido-1 Grounding",
     "Decido-1",
     "Clef",
