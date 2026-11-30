@@ -18,7 +18,7 @@ export const scoresData: ModelData[] = [
     link: "https://huggingface.co/datasets/Gauntletscore/gauntletscore-sovereign-1.0-llm-aggrefact",
   },
   {
-    model: "GauntletScore (Nov 2026)",
+    model: "GauntletScore",
     Size: "-",
     CNN: 76.5,
     XSum: 74.9,
